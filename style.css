@@ -2162,11 +2162,12 @@ body.skill-modal-open { overflow: hidden; }
 
 .header-christmas-lights {
     position: absolute;
-    inset: auto 0 0;
-    height: 0;
+    inset: 100% 0 auto;
+    height: 15px;
+    align-items: flex-start;
     display: flex;
     justify-content: space-around;
-    border-top: 1px solid #536653;
+    border-top: 1px solid #708572;
     pointer-events: none;
 }
 
