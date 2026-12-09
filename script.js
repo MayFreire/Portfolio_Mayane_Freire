@@ -160,7 +160,7 @@ const mayaContext = {
     formacao: { title: "Formação acadêmica", message: "Mayane cursa pós-graduação em Ciência de Dados na UniCesumar. Já concluiu a pós em Desenvolvimento de Sistemas com Python (2024–2025) e a graduação em Análise e Desenvolvimento de Sistemas (2020–2024), também na UniCesumar." },
     certificados: { title: "Certificados e cursos", message: "Este espaço reúne a formação complementar de Mayane." },
     cursos: { title: "Cursos", message: "Aqui você pode conhecer os cursos e estudos de Mayane." },
-    contato: { title: "Contato", message: "Você pode falar com Mayane pelo e-mail mayane18soraya@gmail.com, conhecer seu GitHub e LinkedIn e baixar o currículo. Ela está em Pernambuco, Brasil." }
+    contato: { title: "Contato", message: "Você pode falar com Mayane pelo e-mail mayane.sbfreire@gmail.com, conhecer seu GitHub e LinkedIn e baixar o currículo. Ela está em Pernambuco, Brasil." }
 };
 
 const mayaStatusText = document.getElementById("mayaStatusText");
@@ -436,7 +436,7 @@ const skills = {
     "level": "Experiência profissional",
     "description": "Transformo consultas SQL em relatórios, visões e etiquetas no Report Builder para que os usuários possam interpretar e usar os dados em suas rotinas.",
     "projects": [
-      "Relatórios operacionais na rotina 8800 do WinThor",
+      "Relatórios operacionais na rotina 8000 do WinThor",
       "Etiquetas para a operação de embalagem"
     ]
   },
@@ -467,7 +467,7 @@ const skills = {
     "description": "Atuo com o ERP WinThor na parametrização e no suporte às rotinas da empresa, incluindo a entrega de relatórios aos usuários.",
     "projects": [
       "Suporte técnico e funcional",
-      "Relatórios na rotina 8800"
+      "Relatórios na rotina 8000"
     ]
   },
   "maxima": {
