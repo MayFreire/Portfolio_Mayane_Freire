@@ -726,7 +726,7 @@ function headerSeason(year, month, day) {
     const seasons = [
         [fixed(12, 26), fixed(12, 31), "🎆 ✨", "#f9ce76"],
         [fixed(1, 1), fixed(1, 6), "🎆 ✨", "#f9ce76"],
-        [fixed(12, 1), fixed(12, 25), "🎄 ✨", "#86efac"],
+        [fixed(12, 1), fixed(12, 25), "🎄 ✨", "#86efac", "christmas"],
         [carnival - 3 * oneDay, carnival, "🎭 🎊", "#d8b4fe"],
         [fixed(3, 8), fixed(3, 8), "🌷 ✦", "#f9a8d4"],
         [easter - 6 * oneDay, easter, "🐰 🥚", "#f9a8d4"],
@@ -751,13 +751,25 @@ function decorateHeader() {
     const season = headerSeason(dates.year, dates.month, dates.day);
     if (!season) return;
 
-    const [, , symbols, color] = season;
+    const [, , symbols, color, theme] = season;
+    const header = logo.closest(".header");
+    if (theme === "christmas") {
+        const lights = document.createElement("div");
+        lights.className = "header-christmas-lights";
+        lights.setAttribute("aria-hidden", "true");
+        for (let index = 0; index < 52; index++) {
+            lights.append(document.createElement("span"));
+        }
+        header.append(lights);
+        return;
+    }
+
     const ornaments = document.createElement("span");
     ornaments.className = "header-ornaments";
     ornaments.setAttribute("aria-hidden", "true");
     ornaments.textContent = symbols;
     logo.append(ornaments);
-    logo.closest(".header").style.setProperty("--season-accent", color);
+    header.style.setProperty("--season-accent", color);
 }
 
 decorateHeader();
