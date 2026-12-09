@@ -2154,3 +2154,8 @@ body.skill-modal-open { overflow: hidden; }
     height: auto;
     border-radius: 12px;
 }
+
+/* Seasonal details stay beside the monogram and below the navigation. */
+.header .logo { display: inline-flex; align-items: center; gap: 0.55rem; white-space: nowrap; }
+.header-ornaments { font-size: clamp(0.8rem, 1.5vw, 1.1rem); color: var(--season-accent); pointer-events: none; }
+.header:has(.header-ornaments) { border-bottom-color: color-mix(in srgb, var(--season-accent) 28%, transparent); }
